@@ -36,7 +36,9 @@ export const ProductShoppingCart = ({product}: ProductShoppingCartProps) => {
           onSetValue={(value) => setQuantity(product.id, value)}
         />
         <div className="flex flex-col text-right">
-          <span className="h-fit font-semibold">${product.price * product.quantity}</span>
+          <span className="h-fit font-semibold">
+            ${(product.price * product.quantity).toFixed(2)}
+          </span>
           <span className="text-xs font-medium text-gray-400">${product.price} each</span>
         </div>
       </div>
